@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WLC Tech — Sites, agentes de IA e bots para WhatsApp em Fortaleza</title>
+<meta name="description" content="A WLC Tech cria sites e landing pages, agentes de IA, bots para WhatsApp e cuida da manutenção e do suporte de pequenas e médias empresas em Fortaleza.">
+<style>
+:root{--noite:#07111F;--painel:#0D1F35;--verde:#25D366;--teal:#00A884;--ouro:#F5C542;--gelo:#F5F8FA;--muted:#A9BED3}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--noite);color:var(--gelo);line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:10;background:rgba(7,17,31,.88);backdrop-filter:blur(12px);border-bottom:1px solid rgba(245,197,66,.18)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:16px}
+.logo{font-weight:900;letter-spacing:.14em;font-size:1.25rem}
+.logo b{color:var(--ouro)} .logo span{color:var(--verde)}
+.nav nav{display:flex;gap:22px;color:var(--muted);font-size:.95rem}
+.nav nav a:hover{color:var(--gelo)}
+.btn{display:inline-block;background:var(--verde);color:#06280f;font-weight:800;padding:13px 22px;border-radius:999px;box-shadow:0 10px 30px rgba(37,211,102,.28)}
+.btn:hover{filter:brightness(1.06)}
+.btn.ghost{background:transparent;color:var(--gelo);border:1px solid rgba(245,248,250,.35);box-shadow:none}
+.hero{position:relative;overflow:hidden;padding:92px 0 76px;background:radial-gradient(720px 420px at 85% -10%,rgba(0,168,132,.35),transparent 60%),radial-gradient(640px 420px at 8% 110%,rgba(245,197,66,.16),transparent 60%),linear-gradient(180deg,#0A1B31,var(--noite))}
+.eyebrow{color:var(--ouro);font-weight:800;letter-spacing:.18em;text-transform:uppercase;font-size:.78rem}
+h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.05;margin:14px 0 18px;max-width:14ch}
+h1 em{font-style:normal;color:var(--verde)}
+.lead{color:var(--muted);font-size:1.16rem;max-width:58ch;margin:0 0 30px}
+.actions{display:flex;gap:14px;flex-wrap:wrap}
+.trust{display:flex;gap:12px;flex-wrap:wrap;margin-top:36px}
+.chip{border:1px solid rgba(245,248,250,.16);background:rgba(13,31,53,.72);border-radius:999px;padding:8px 14px;color:var(--muted);font-size:.9rem}
+.chip b{color:var(--gelo)}
+section{padding:72px 0}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);line-height:1.15;margin:10px 0 12px}
+.sub{color:var(--muted);max-width:62ch;margin:0 0 34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:linear-gradient(180deg,rgba(13,31,53,.95),rgba(13,31,53,.65));border:1px solid rgba(245,248,250,.1);border-radius:20px;padding:26px}
+.card:hover{border-color:rgba(37,211,102,.45)}
+.icon{font-size:1.7rem;margin-bottom:12px}
+.card h3{margin:0 0 8px;font-size:1.18rem}
+.card p{color:var(--muted);margin:0 0 14px}
+.card a{color:var(--verde);font-weight:700}
+.case{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center;background:linear-gradient(135deg,rgba(0,168,132,.16),rgba(245,197,66,.08));border:1px solid rgba(245,197,66,.25);border-radius:26px;padding:36px}
+.mock{background:var(--painel);border:1px solid rgba(245,248,250,.14);border-radius:18px;padding:22px}
+.mock .bar{display:flex;gap:7px;margin-bottom:18px}
+.mock .bar i{width:11px;height:11px;border-radius:50%;background:#33506f;display:block}
+.mock .bar i:first-child{background:var(--ouro)} .mock .bar i:nth-child(2){background:var(--teal)}
+.slot{display:flex;justify-content:space-between;border:1px solid rgba(245,248,250,.1);border-radius:12px;padding:12px 14px;margin-bottom:10px;color:var(--muted)}
+.slot b{color:var(--gelo)} .slot span{color:var(--verde);font-weight:700}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;counter-reset:passo}
+.step{padding:24px;border-left:3px solid var(--ouro);background:rgba(13,31,53,.55);border-radius:0 16px 16px 0}
+.step::before{counter-increment:passo;content:"0" counter(passo);color:var(--ouro);font-weight:900;letter-spacing:.1em}
+.step h3{margin:8px 0 6px}.step p{color:var(--muted);margin:0}
+.faq details{border:1px solid rgba(245,248,250,.12);border-radius:16px;padding:18px 20px;margin-bottom:12px;background:rgba(13,31,53,.55)}
+.faq summary{cursor:pointer;font-weight:800}
+.faq p{color:var(--muted);margin:10px 0 0}
+.cta{text-align:center;background:radial-gradient(620px 340px at 50% 0%,rgba(37,211,102,.22),transparent 65%),var(--painel);border:1px solid rgba(37,211,102,.3);border-radius:28px;padding:52px 26px}
+.cta p{color:var(--muted);max-width:52ch;margin:0 auto 26px}
+footer{border-top:1px solid rgba(245,248,250,.1);padding:30px 0 44px;color:var(--muted);font-size:.94rem}
+.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+@media(max-width:760px){.nav nav{display:none}.case{grid-template-columns:1fr;padding:26px}.hero{padding:64px 0 56px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="logo" href="#">WLC <b>TECH</b><span>.</span></a>
+  <nav><a href="#servicos">Serviços</a><a href="#case">Case</a><a href="#como-funciona">Como funciona</a><a href="#faq">Dúvidas</a></nav>
+  <a class="btn" href="https://wa.me/5585985410044?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20WLC%20Tech%20e%20quero%20saber%20mais%20sobre%20os%20servi%C3%A7os.">Falar no WhatsApp</a>
+</div></header>
+
+<main>
+<div class="hero"><div class="wrap">
+  <p class="eyebrow">Fortaleza · Pequenas e médias empresas</p>
+  <h1>Seu negócio vendendo melhor, <em>do clique à conversa.</em></h1>
+  <p class="lead">Sites e landing pages que passam confiança, agentes de IA e bots que respondem no WhatsApp sem deixar cliente esperando, e manutenção para nada ficar abandonado.</p>
+  <div class="actions">
+    <a class="btn" href="https://wa.me/5585985410044?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20WLC%20Tech%20e%20quero%20saber%20mais%20sobre%20os%20servi%C3%A7os.">Pedir uma conversa</a>
+    <a class="btn ghost" href="#servicos">Ver os serviços</a>
+  </div>
+  <div class="trust">
+    <span class="chip"><b>4 frentes</b> em um só parceiro</span>
+    <span class="chip">Atendimento <b>direto no WhatsApp</b></span>
+    <span class="chip">Feito para <b>empresas de Fortaleza</b></span>
+  </div>
+</div></div>
+
+<section id="servicos"><div class="wrap">
+  <p class="eyebrow">O que fazemos</p>
+  <h2>Presença, atendimento e cuidado contínuo</h2>
+  <p class="sub">Você não precisa montar um time de tecnologia. A WLC Tech cuida da parte digital para você cuidar do seu negócio.</p>
+  <div class="grid">
+    <article class="card"><div class="icon">🌐</div><h3>Sites e landing pages</h3><p>Páginas rápidas e bonitas que apresentam sua empresa, mostram seus serviços e levam o visitante direto para o seu WhatsApp.</p><a href="https://wa.me/5585985410044?text=Ol%C3%A1!%20Quero%20um%20site%20ou%20landing%20page%20para%20minha%20empresa.">Quero meu site →</a></article>
+    <article class="card"><div class="icon">🤖</div><h3>Agentes de IA</h3><p>Atendimento inteligente que entende o cliente, responde dúvidas frequentes e qualifica quem chega, a qualquer hora do dia.</p><a href="https://wa.me/5585985410044?text=Ol%C3%A1!%20Quero%20saber%20como%20um%20agente%20de%20IA%20pode%20ajudar%20minha%20empresa.">Como funciona →</a></article>
+    <article class="card"><div class="icon">💬</div><h3>Bots para WhatsApp</h3><p>Respostas automáticas, menus e fluxos de agendamento ou orçamento para nenhum cliente ficar sem resposta.</p><a href="https://wa.me/5585985410044?text=Ol%C3%A1!%20Quero%20um%20bot%20para%20o%20WhatsApp%20da%20minha%20empresa.">Automatizar meu WhatsApp →</a></article>
+    <article class="card"><div class="icon">🛡️</div><h3>Manutenção e suporte</h3><p>Atualizações, correções e acompanhamento contínuo. Site no ar não é site cuidado, e aqui ele fica cuidado.</p><a href="https://wa.me/5585985410044?text=Ol%C3%A1!%20Preciso%20de%20manuten%C3%A7%C3%A3o%20e%20suporte%20para%20meu%20site.">Cuidar do meu site →</a></article>
+  </div>
+</div></section>
+
+<section id="case" style="padding-top:0"><div class="wrap">
+  <div class="case">
+    <div>
+      <p class="eyebrow">Case real</p>
+      <h2>Agenda do Barbeiro, by WLC Tech</h2>
+      <p class="sub" style="margin-bottom:22px">Um sistema de agendamento criado para barbearias organizarem horários e atenderem melhor, sem complicação. Está no ar e pode ser acessado agora.</p>
+      <a class="btn" href="https://agendadobarbeiro.vercel.app">Ver o projeto no ar</a>
+    </div>
+    <div class="mock" aria-hidden="true">
+      <div class="bar"><i></i><i></i><i></i></div>
+      <div class="slot"><b>Gestão simples para barbearias</b><span>● no ar</span></div>
+      <div class="slot">Agenda organizada <span>✓</span></div>
+      <div class="slot">Horários sob controle <span>✓</span></div>
+      <div class="slot">Login com Google <span>✓</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="como-funciona" style="padding-top:0"><div class="wrap">
+  <p class="eyebrow">Como funciona</p>
+  <h2>Do primeiro olá ao site no ar</h2>
+  <p class="sub">Um caminho simples, sem juridiquês e sem você precisar entender de tecnologia.</p>
+  <div class="steps">
+    <div class="step"><h3>Conversa</h3><p>Você conta o que sua empresa precisa pelo WhatsApp.</p></div>
+    <div class="step"><h3>Proposta</h3><p>Você recebe o escopo e o caminho, claros, antes de decidir.</p></div>
+    <div class="step"><h3>Construção</h3><p>Site, agente ou bot criado com a identidade da sua marca.</p></div>
+    <div class="step"><h3>Cuidado</h3><p>Publicação, manutenção e suporte para continuar funcionando.</p></div>
+  </div>
+</div></section>
+
+<section id="faq" class="faq" style="padding-top:0"><div class="wrap">
+  <p class="eyebrow">Dúvidas frequentes</p>
+  <h2>Antes de chamar no WhatsApp</h2>
+  <p class="sub">As perguntas que toda empresa faz antes de começar.</p>
+  <details><summary>Minha empresa é pequena. Vale a pena ter site?</summary><p>Vale justamente por ser pequena: o site é onde o cliente confere se sua empresa existe, o que ela faz e como chamar. Ele trabalha por você mesmo quando você está atendendo.</p></details>
+  <details><summary>O bot substitui meu atendimento humano?</summary><p>Não. Ele responde o repetitivo e qualifica quem chega, para você entrar na conversa já sabendo o que o cliente precisa.</p></details>
+  <details><summary>Já tenho um site, mas ele está parado. Vocês cuidam?</summary><p>Sim. Manutenção e suporte são uma das nossas frentes: atualização, correção e acompanhamento para o site não ficar abandonado.</p></details>
+  <details><summary>Por onde eu começo?</summary><p>Pelo WhatsApp. Conte em uma frase o que sua empresa faz e o que você quer melhorar, e a gente indica o primeiro passo.</p></details>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="cta">
+    <p class="eyebrow">Vamos conversar</p>
+    <h2>Seu próximo cliente pode estar procurando você agora</h2>
+    <p>Chame no WhatsApp, conte o que sua empresa precisa e receba o primeiro passo sem compromisso.</p>
+    <a class="btn" href="https://wa.me/5585985410044?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20WLC%20Tech%20e%20quero%20saber%20mais%20sobre%20os%20servi%C3%A7os.">Chamar a WLC Tech no WhatsApp</a>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap foot">
+  <span><b style="color:var(--gelo)">WLC TECH</b> · Sites, agentes de IA, bots para WhatsApp, manutenção e suporte</span>
+  <span>Fortaleza/CE · <a href="https://www.instagram.com/wlc.tech" style="color:var(--verde)">@wlc.tech</a> · <a href="https://wa.me/5585985410044" style="color:var(--verde)">(85) 98541-0044</a></span>
+</div></footer>
+</body>
+</html>
